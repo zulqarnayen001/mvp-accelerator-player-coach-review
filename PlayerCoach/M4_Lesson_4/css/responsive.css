@@ -119,6 +119,7 @@ body.portrait .pbleft .mins{flex-wrap:wrap;align-self:end;gap:6px}
 body.portrait .pbleft .mins b{font-size:72px}
 body.portrait .pbleft .mins small{font-size:var(--t-body);white-space:normal}
 body.portrait .pbleft .where{align-self:start;margin-top:8px;font-size:var(--t-body)}
+body.portrait .pbleft .pbpdf{grid-column:1 / -1;justify-self:start;white-space:nowrap;margin-top:12px}   
 body.portrait .pbwrap .pbright{width:100%!important;height:auto!important;padding:26px 20px 24px}
 body.portrait .drillrow{grid-template-columns:100px minmax(0,1fr);gap:8px 12px}
 body.portrait .drillrow > div:last-child{grid-column:1 / -1}

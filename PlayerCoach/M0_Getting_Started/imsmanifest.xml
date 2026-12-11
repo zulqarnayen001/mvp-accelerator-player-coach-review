@@ -39,6 +39,8 @@
       <file href="assets/fonts/Montserrat-LICENSE.txt"/>
       <file href="assets/fonts/Montserrat-VF.ttf"/>
       <file href="assets/mark.svg"/>
+      <file href="assets/my90_cover.jpg"/>
+      <file href="assets/my90_print_cover.jpg"/>
       <file href="assets/photos/ai_celebration_team.jpg"/>
       <file href="assets/photos/ai_leader_with_reports.jpg"/>
       <file href="assets/photos/ai_man_assessment.jpg"/>
@@ -59,8 +61,6 @@
       <file href="assets/pro_sagar.jpg"/>
       <file href="assets/pro_stephanie.jpg"/>
       <file href="assets/pro_tracey.jpg"/>
-      <file href="assets/scorecard_cover.jpg"/>
-      <file href="assets/scorecard_example_cover.jpg"/>
       <file href="assets/star.svg"/>
       <file href="audio/ci_a.mp3"/>
       <file href="audio/ci_b.mp3"/>
@@ -79,6 +79,7 @@
       <file href="audio/r2_code_pre.mp3"/>
       <file href="audio/r2_form_pre.mp3"/>
       <file href="audio/r2_pc_G6.mp3"/>
+      <file href="captions/sponsor_avanos.vtt"/>
       <file href="captions/welcome.vtt"/>
       <file href="common/anyElement.xsd"/>
       <file href="common/dataTypes.xsd"/>
@@ -123,9 +124,11 @@
       <file href="lomCustom.xsd"/>
       <file href="lomLoose.xsd"/>
       <file href="lomStrict.xsd"/>
-      <file href="resources/90-Day_Way_Core_4_Scorecard.pdf"/>
-      <file href="resources/90-Day_Way_Core_4_Scorecard_Example.pdf"/>
       <file href="resources/Commitment_and_Starting_Line_Agenda.pdf"/>
+      <file href="resources/My_90-Day_Way_Scorecard.pdf"/>
+      <file href="resources/My_90-Day_Way_Scorecard_Print.pdf"/>
+      <file href="resources/Pattern_Under_Pressure_Reflection_Guide.pdf"/>
+      <file href="resources/Pattern_Under_Pressure_Reflection_Guide_Print.pdf"/>
       <file href="resources/PlayerCoach_Growth_Guide_Benchmark.pdf"/>
       <file href="resources/PlayerCoach_Playbook_0_Getting_Started.pdf"/>
       <file href="resources/PlayerCoach_Playbook_Full_Season.pdf"/>

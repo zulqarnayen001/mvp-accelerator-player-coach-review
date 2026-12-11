@@ -1522,7 +1522,9 @@ body.portrait .enginescr .engine .stat small.src{flex-basis:100%;margin-top:0}
 .wallscr.wls-solo .wf-title{grid-column:1;grid-row:2}
 .wallscr.wls-solo .wf-sub{grid-column:1;grid-row:3;align-self:start}
 .wallscr.wls-solo .wf-cta{grid-column:2;grid-row:1 / span 3;margin-top:0;align-self:center}
-.vmo-tap .vmo-poster{display:none}
+.vmo-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;pointer-events:none;width:96px;height:96px;border-radius:50%;background:rgba(201,164,92,.96);display:grid;place-items:center;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.vmo-play svg{width:40px;height:40px;margin-left:6px;fill:var(--deep)}
+.vmo-tap.vplay .vmo-play{display:none}
 .vmo-tip{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:2;pointer-events:none;max-width:90%;padding:6px 14px;border-radius:999px;background:rgba(7,15,27,.8);color:#fff;font-size:var(--t-small);font-weight:700;line-height:1.3;text-align:center}
 .vmo-tap.vplay .vmo-tip{display:none}
 .vmo-nudge .vmo-tip{animation:vmoNudge .5s ease 2}
@@ -1548,3 +1550,37 @@ body.portrait .enginescr .engine .stat small.src{flex-basis:100%;margin-top:0}
 .hallvisit .hv-acts{display:flex;flex-wrap:wrap;gap:10px}
 .hallvisit .hv-close{margin:0 0 8px;font-size:var(--t-lead);font-weight:800;color:var(--gold-l)}
 .hallvisit .cn-note{margin:0;color:#C9D3E0;font-size:var(--t-small)}
+.docref{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:inherit;display:inline;
+  text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:2px}
+.docref:hover{text-decoration-color:currentColor;background:rgba(201,164,92,.14)}
+.vmo-slow{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;padding:14px 18px;background:rgba(7,15,27,.9);color:#fff;text-align:center}
+.vmo-slow p{margin:0;max-width:560px;font-size:var(--t-body,16px);line-height:1.35}
+.vmo-slow .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.vmo-slow .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.vmo-spin{width:20px;height:20px;border-radius:50%;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;animation:vmoSpin 1s linear infinite;flex:none}
+@keyframes vmoSpin{to{transform:rotate(360deg)}}
+.vmo-buf-msg{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%);display:none;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:rgba(7,15,27,.82);color:#fff;font-size:15px;pointer-events:none}
+.vmo-buf-msg i{width:16px;height:16px;border-radius:50%;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;animation:vmoSpin 1s linear infinite}
+.vmo-buf .vmo-buf-msg{display:flex}
+@media (prefers-reduced-motion:reduce){.vmo-spin,.vmo-buf-msg i{animation-duration:3s}}
+.vmo-buf:has(.vmo-slow) .vmo-buf-msg{display:none}
+.howtime{position:absolute;left:72px;right:72px;bottom:10px;margin:0;display:flex;gap:12px;align-items:center;padding:8px 18px;border-radius:8px;background:#FBF4E6;border:1px solid #E3CD93;font-size:var(--t-small);line-height:1.4;color:var(--body)}
+.howtime .ic{width:22px;height:22px;flex:none;color:var(--gold-t)}
+body.portrait .howtime{position:relative;left:auto;right:auto;bottom:auto;margin:14px 20px 20px;align-items:flex-start}
+body:not(.portrait) .slide:has(.howtime) .path{top:164px}
+body:not(.portrait):has(.slide .howtime) .cc-bar{bottom:83px}
+body:not(.portrait) .slide:has(.howtime) .phase{gap:5px}
+body:not(.portrait) .slide:has(.howtime) .phase h3{line-height:1.2;margin-top:4px}
+body:not(.portrait) .slide:has(.howtime) .phase .stp b{line-height:1.3}
+body:not(.portrait) .slide:has(.howtime) .phase .stp{padding:7px 12px}
+.scard #calOpen .ic{width:18px;height:18px}
+.modal-card .calrows{display:flex;flex-direction:column;gap:16px;margin:16px 0 14px}
+.modal-card .calrow{display:flex;flex-direction:column;gap:8px}
+.modal-card .callbl b{display:block;font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--navy)}
+.modal-card .callbl span{display:block;font-size:16px;color:var(--muted);margin-top:2px}
+.modal-card .calbtns{display:flex;flex-wrap:wrap;gap:10px}
+.modal-card .caltip{margin:14px 0 0;font-size:15px}
+.wrote.short{max-height:132px}
+.ci-guide{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:12px}
+.ci-guide p{margin:0;flex:1 1 220px;font-size:var(--t-small);line-height:1.35;color:var(--muted)}
+.ci-guide .btn{flex:0 0 auto;max-width:100%}
