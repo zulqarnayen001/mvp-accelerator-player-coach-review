@@ -999,3 +999,14 @@ body.portrait .sponsor2 .bigplay span{top:82px;left:50%;transform:translateX(-50
 body.portrait .bigplay span{white-space:nowrap;overflow-wrap:normal;max-width:none}   
 body.portrait .wallscr.hallvisit .hv-card{margin:0 0 20px;padding:16px}
 body.portrait .hallvisit .hv-acts{width:100%}
+.pbf input.pbpick[type=date]{min-width:9.6em}
+.pbf input.pbpick[type=time]{min-width:9.2em}
+.pbp-cells.pkwrap > :is(.pbp-radio,.pbp-ck,.pbp-rate){grid-column:1/-1}
+@media print{
+  @page{size:landscape;margin:10mm}
+  html,body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;height:auto!important;overflow:visible!important}
+  .topbar,.sidebar,.bottombar,.skip,#ccBar,.cc-bar,.transcript,.zoom-sizer,.fx-confetti,.modal,.panel,#formHost:empty{display:none!important}
+  .player,.player .body{display:block!important;position:static!important;height:auto!important;width:auto!important;overflow:visible!important}
+  .stage-wrap{position:relative!important;display:block!important;inset:auto!important;width:973px!important;height:548px!important;overflow:hidden!important;margin:70px auto 0!important;padding:0!important}
+  .stage-wrap .stage{position:absolute!important;left:0!important;top:0!important;margin:0!important;transform:scale(.76)!important;transform-origin:0 0!important}
+}

@@ -1584,3 +1584,9 @@ body:not(.portrait) .slide:has(.howtime) .phase .stp{padding:7px 12px}
 .ci-guide{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:12px}
 .ci-guide p{margin:0;flex:1 1 220px;font-size:var(--t-small);line-height:1.35;color:var(--muted)}
 .ci-guide .btn{flex:0 0 auto;max-width:100%}
+.stage-wrap > .cc-bar{bottom:auto}
+.stage-wrap > .cc-bar span{font-size:var(--ccf,21px)}
+.poplayer .pop{max-width:33%}
+.poplayer .pop.stack,.poplayer .pop.options{width:33%}
+.poplayer .pop:is(.shift,.reframe,.condition,.stack){left:16px;top:16px}
+.poplayer .pop:is(.notice,.again,.options){right:16px;top:16px}
